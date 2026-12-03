@@ -1,0 +1,64 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Keystone Estates Property Management SaaS
+title: "[Feature]: "
+labels: ["enhancement"]
+assignees:
+  - serviceprovidermanchester
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Thank you for your feature suggestion!**
+        Please describe it in detail so we can evaluate it effectively.
+        Maintained by [SPManchester Private Limited](https://www.spmanchester.com).
+
+  - type: checkboxes
+    id: existing
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing [Issues](https://github.com/serviceprovidermanchester/spm-saas-property-management/issues) and this is not a duplicate
+          required: true
+        - label: I checked the [Roadmap](https://github.com/serviceprovidermanchester/spm-saas-property-management#-roadmap) and this is not already planned
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve? What is currently frustrating or missing?
+      placeholder: "As a branch manager, I cannot... which means I have to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like, including any API changes, new views, or database changes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Are there workarounds or alternative approaches you considered?
+
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Which Roadmap Phase Does This Fit?
+      options:
+        - "v1.1 — Portal feeds / Email & SMS notifications"
+        - "v1.2 — Offer management / Tenancy progression"
+        - "v2.0 — Multi-branch"
+        - "New — Not on the current roadmap"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Mockups, links to relevant documentation, or any other supporting information.

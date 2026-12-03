@@ -1,0 +1,75 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in Keystone Estates Property Management SaaS
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees:
+  - serviceprovidermanchester
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Thank you for reporting a bug!**
+        Please fill in as much detail as possible to help us reproduce and fix the issue quickly.
+        Maintained by [SPManchester Private Limited](https://www.spmanchester.com).
+
+  - type: checkboxes
+    id: existing
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing [Issues](https://github.com/serviceprovidermanchester/spm-saas-property-management/issues) and this is not a duplicate
+          required: true
+        - label: I confirmed this bug exists on the latest `main` branch
+          required: true
+
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js Version
+      description: Run `node --version`
+      placeholder: "e.g. v22.5.0"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: "e.g. macOS 15.1, Ubuntu 24.04, Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Numbered, minimal steps that consistently produce the bug.
+      placeholder: |
+        1. Start the server with `node src/server.js`
+        2. POST /api/v1/auth/login with valid credentials
+        3. GET /api/v1/valuations/:id
+        4. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      placeholder: "What did you expect to happen?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      placeholder: "What actually happened? Include error messages, status codes, stack traces."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Screenshots, curl commands, relevant route files, or any other context.
